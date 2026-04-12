@@ -68,7 +68,9 @@ class LuqmanA:
 
 <div align="center">
 
-[![OpenMEP](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kakarot-oncloud&theme=github_dark)](https://github.com/kakarot-oncloud/openmep)
+<a href="https://github.com/kakarot-oncloud/openmep">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=kakarot-oncloud&repo=openmep&theme=github_dark&hide_border=true&title_color=CC0000&icon_color=CC0000&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="OpenMEP Repository Card"/>
+</a>
 
 </div>
 
@@ -102,6 +104,16 @@ class LuqmanA:
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=kakarot-oncloud&theme=github-dark-blue&hide_border=true&stroke=CC0000&ring=CC0000&fire=FF6B35&currStreakLabel=CC0000&background=0d1117&dates=888888&sideNums=CC0000&sideLabels=888888&currStreakNum=CC0000&border_radius=8" width="580" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-trophies.vercel.app/?username=kakarot-oncloud&theme=darkhub&no-frame=true&no-bg=false&row=1&column=7&margin-w=8" alt="GitHub Trophies"/>
 
 </div>
 
